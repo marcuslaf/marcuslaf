@@ -11,14 +11,14 @@
 </defs>
 <rect width="636" height="488" rx="10" fill="url(#bgGradTL)" stroke="#21262d" stroke-width="1"/>
 <text x="28" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">📊 Linguagens mais usadas</text>
-<text x="288" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8b949e">⭐ 6 stars · 63 repositórios</text>
-<path d="M 118.0 228.0 L 118.0 194.0 A 72 72 0 0 1 189.4412228752124 274.9527467346189 L 155.70508985080653 270.72506077660444 A 38 38 0 0 0 118.0 228.0 Z" fill="#3572A5" opacity="0.9"/>
-<path d="M 155.70508985080653 270.72506077660444 L 189.4412228752124 274.9527467346189 A 72 72 0 0 1 149.2396292164642 330.8697584889742 L 134.48758208646723 300.2368169802919 A 38 38 0 0 0 155.70508985080653 270.72506077660444 Z" fill="#b07219" opacity="0.9"/>
-<path d="M 134.48758208646723 300.2368169802919 L 149.2396292164642 330.8697584889742 A 72 72 0 0 1 86.76037078353582 330.8697584889742 L 101.5124179135328 300.2368169802919 A 38 38 0 0 0 134.48758208646723 300.2368169802919 Z" fill="#563d7c" opacity="0.9"/>
-<path d="M 101.5124179135328 300.2368169802919 L 86.76037078353582 330.8697584889742 A 72 72 0 0 1 49.74923107596652 288.9310388181213 L 81.97876084564899 278.102492709564 A 38 38 0 0 0 101.5124179135328 300.2368169802919 Z" fill="#f1e05a" opacity="0.9"/>
-<path d="M 81.97876084564899 278.102492709564 L 49.74923107596652 288.9310388181213 A 72 72 0 0 1 48.691054219599124 246.49948629370365 L 81.42027861589955 255.70806221056583 A 38 38 0 0 0 81.97876084564899 278.102492709564 Z" fill="#e34c26" opacity="0.9"/>
-<path d="M 81.42027861589955 255.70806221056583 L 48.691054219599124 246.49948629370365 A 72 72 0 0 1 117.99999999999999 194.0 L 118.0 228.0 A 38 38 0 0 0 81.42027861589955 255.70806221056583 Z" fill="#586069" opacity="0.9"/>
-<text x="118" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">63</text>
+<text x="288" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8b949e">⭐ 6 stars · 62 repositórios</text>
+<path d="M 118.0 228.0 L 118.0 194.0 A 72 72 0 0 1 189.16971935162402 276.9027999803295 L 155.56179632446822 271.7542555451739 A 38 38 0 0 0 118.0 228.0 Z" fill="#3572A5" opacity="0.9"/>
+<path d="M 155.56179632446822 271.7542555451739 L 189.16971935162402 276.9027999803295 A 72 72 0 0 1 146.39362156815895 332.1649624366566 L 132.9855224943061 300.92039684156873 A 38 38 0 0 0 155.56179632446822 271.7542555451739 Z" fill="#b07219" opacity="0.9"/>
+<path d="M 132.9855224943061 300.92039684156873 L 146.39362156815895 332.1649624366566 A 72 72 0 0 1 83.05825869776217 328.9529563624099 L 99.55852542381893 299.22517141349414 A 38 38 0 0 0 132.9855224943061 300.92039684156873 Z" fill="#563d7c" opacity="0.9"/>
+<path d="M 99.55852542381893 299.22517141349414 L 83.05825869776217 328.9529563624099 A 72 72 0 0 1 48.298447441633286 284.04698232262785 L 81.21306948308424 275.5247962258314 A 38 38 0 0 0 99.55852542381893 299.22517141349414 Z" fill="#f1e05a" opacity="0.9"/>
+<path d="M 81.21306948308424 275.5247962258314 L 48.298447441633286 284.04698232262785 A 72 72 0 0 1 50.481846485410216 240.9940217951729 L 82.36541897841096 252.8024003918968 A 38 38 0 0 0 81.21306948308424 275.5247962258314 Z" fill="#e34c26" opacity="0.9"/>
+<path d="M 82.36541897841096 252.8024003918968 L 50.481846485410216 240.9940217951729 A 72 72 0 0 1 117.99999999999999 194.0 L 118.0 228.0 A 38 38 0 0 0 82.36541897841096 252.8024003918968 Z" fill="#586069" opacity="0.9"/>
+<text x="118" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="middle">62</text>
 <text x="118" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#586069" text-anchor="middle">repos</text>
 <circle cx="222" cy="68" r="4" fill="#3572A5" opacity="0.9"/>
 <text x="232" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="500">Python</text>
@@ -33,7 +33,7 @@
 <rect x="232" y="116" width="188.23529411764707" height="10" rx="5" fill="#b07219" opacity="0.85"/>
 <circle cx="222" cy="156" r="4" fill="#563d7c" opacity="0.9"/>
 <text x="232" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="500">CSS</text>
-<text x="552" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">9 repos · 14%</text>
+<text x="552" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">9 repos · 15%</text>
 <rect x="232" y="160" width="320" height="10" rx="5" fill="#161b22"/>
 <rect x="232" y="160" width="169.41176470588235" height="10" rx="5" fill="#563d7c" opacity="0.85"/>
 <text x="560" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#586069">⭐1</text>
@@ -48,16 +48,16 @@
 <rect x="232" y="248" width="320" height="10" rx="5" fill="#161b22"/>
 <rect x="232" y="248" width="112.94117647058825" height="10" rx="5" fill="#e34c26" opacity="0.85"/>
 <text x="560" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#586069">⭐1</text>
-<circle cx="222" cy="288" r="4" fill="#3178C6" opacity="0.9"/>
-<text x="232" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="500">TypeScript</text>
+<circle cx="222" cy="288" r="4" fill="#178600" opacity="0.9"/>
+<text x="232" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="500">C#</text>
 <text x="552" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">5 repos · 8%</text>
 <rect x="232" y="292" width="320" height="10" rx="5" fill="#161b22"/>
-<rect x="232" y="292" width="94.11764705882354" height="10" rx="5" fill="#3178C6" opacity="0.85"/>
-<circle cx="222" cy="332" r="4" fill="#178600" opacity="0.9"/>
-<text x="232" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="500">C#</text>
-<text x="552" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">5 repos · 8%</text>
+<rect x="232" y="292" width="94.11764705882354" height="10" rx="5" fill="#178600" opacity="0.85"/>
+<circle cx="222" cy="332" r="4" fill="#3178C6" opacity="0.9"/>
+<text x="232" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="500">TypeScript</text>
+<text x="552" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">4 repos · 6%</text>
 <rect x="232" y="336" width="320" height="10" rx="5" fill="#161b22"/>
-<rect x="232" y="336" width="94.11764705882354" height="10" rx="5" fill="#178600" opacity="0.85"/>
+<rect x="232" y="336" width="75.29411764705883" height="10" rx="5" fill="#3178C6" opacity="0.85"/>
 <circle cx="222" cy="376" r="4" fill="#89e051" opacity="0.9"/>
 <text x="232" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6edf3" font-weight="500">Shell</text>
 <text x="552" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">2 repos · 3%</text>
@@ -68,5 +68,5 @@
 <text x="552" y="420" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">1 repos · 2%</text>
 <rect x="232" y="424" width="320" height="10" rx="5" fill="#161b22"/>
 <rect x="232" y="424" width="18.823529411764707" height="10" rx="5" fill="#586069" opacity="0.85"/>
-<text x="28" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#586069">Atualizado via GitHub Actions · Dados de 63 repositórios públicos</text>
+<text x="28" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#586069">Atualizado via GitHub Actions · Dados de 62 repositórios públicos</text>
 </svg>
